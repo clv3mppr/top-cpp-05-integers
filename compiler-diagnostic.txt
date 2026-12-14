@@ -1,0 +1,4 @@
+population_probe.cpp
+population_probe.cpp(1): warning C4305: 'initializing': truncation from '__int64' to 'int'
+population_probe.cpp(1): warning C4309: 'initializing': truncation of constant value
+
